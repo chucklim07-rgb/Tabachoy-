@@ -1,0 +1,81 @@
+{
+  "user_profile": {
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email": "jane@example.com",
+    "phone": "+15551234567",
+    "resy_auth_token": "YOUR_RESY_AUTH_TOKEN",
+    "resy_payment_method_id": "123456",
+    "opentable_session_token": "YOUR_OT_SESSION_TOKEN",
+    "tock_session_token": "YOUR_TOCK_BEARER_TOKEN"
+  },
+  "targets": [
+    {
+      "restaurant_name": "Carbone",
+      "restaurant_id": "1505",
+      "platform": "resy",
+      "target_dates": [
+        "2026-05-01",
+        "2026-05-02",
+        "2026-05-03"
+      ],
+      "party_size": 2,
+      "time_preferences": {
+        "preferred_times": [
+          "19:00",
+          "19:30",
+          "20:00"
+        ],
+        "acceptable_window_minutes": 60
+      },
+      "preferred_days": [
+        4,
+        5
+      ],
+      "priority": 1,
+      "release_schedule": "7d@00:00",
+      "parallel_attempts": 3,
+      "max_retries": 5,
+      "retry_interval_seconds": 0.5,
+      "notes": "Anniversary dinner"
+    },
+    {
+      "restaurant_name": "Alinea",
+      "restaurant_id": "some-alinea-slug",
+      "platform": "tock",
+      "target_dates": [
+        "2026-05-15"
+      ],
+      "party_size": 4,
+      "time_preferences": {
+        "preferred_times": [
+          "18:00",
+          "18:30"
+        ],
+        "acceptable_window_minutes": 30
+      },
+      "priority": 2,
+      "release_schedule": "30d@10:00",
+      "parallel_attempts": 5,
+      "max_retries": 10
+    }
+  ],
+  "notifications": {
+    "channels": [
+      "console",
+      "sms",
+      "webhook"
+    ],
+    "twilio_account_sid": "AC...",
+    "twilio_auth_token": "...",
+    "twilio_from_number": "+15550001111",
+    "notify_phone": "+15559998888",
+    "webhook_url": "https://discord.com/api/webhooks/..."
+  },
+  "pre_release_poll_seconds": 5.0,
+  "burst_poll_ms": 200.0,
+  "burst_duration_seconds": 30.0,
+  "auto_book": true,
+  "max_parallel_sessions": 3,
+  "respect_tos": true
+}
